@@ -15,9 +15,9 @@ IS_WINDOWS = sys.platform == "win32"
 IS_JETSON = sys.platform == "linux" and os.path.exists("/etc/nv_tegra_release")
 
 if IS_WINDOWS:
-    LLAMA_BIN = r"C:\llama.cpp\llama-completion.exe"
-    MODEL_PATH = r"C:\Users\kodat\DURDEN\davinci-llm\foundation\models\durden_jacksparrow_q4km_final.gguf"
-    TEMP_DIR = r"C:\Users\kodat\DURDEN\davinci-llm"
+    LLAMA_BIN  = r"C:\llama.cpp\llama-completion.exe"
+    MODEL_PATH = r"C:\Users\kodat\DURDEN\foundation\models\durden_jacksparrow_q4km_final.gguf"
+    TEMP_DIR   = r"C:\Users\kodat\DURDEN"
     N_GPU_LAYERS = 16      # max 16 as specified
     CUDA_ENV = True
 
