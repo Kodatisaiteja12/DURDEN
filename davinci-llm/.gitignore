@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+venv/
+env/
+
+# Model weights
+model/weights/
+*.pt
+*.pth
+
+# Tokenizer files
+tokenizer/*.model
+tokenizer/*.vocab
+
+# Logs
+logs/
+
+# Dataset
+data/processed/
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Local LLM models (DO NOT COMMIT)
+foundation/models/*.gguf
+
+#Memory JASON FILES
+memory/persistent_memory.json
+
+# Memory (personal data — never commit)
+memory/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Models (large files — never commit)
+foundation/models/
+
+# Conda / virtualenv
+.env
+.venv
+env/
+
+# Checkpoints
+model/weights/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
